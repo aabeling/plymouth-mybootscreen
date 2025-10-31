@@ -1,0 +1,13 @@
+Links:
+* https://linux-de.com/?p=5677
+* https://www.baeldung.com/linux/plymouth-install-configure
+* https://www.freedesktop.org/wiki/Software/Plymouth/Scripts/
+
+Install:
+
+* update-alternatives --install /usr/share/plymouth/themes/default.plymouth default.plymouth \
+  /usr/share/plymouth/themes/mybootscreen/mybootscreen.plymouth 100
+* update-alternatives --config default.plymouth
+* update-initramfs -u
+
+plymouth-preview does not work! It does not show the current theme?!
